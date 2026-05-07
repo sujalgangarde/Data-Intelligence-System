@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+.env
+node_modules/
+dist/
+.DS_Store
+backend/data/app.db
+backend/storage/vectors/*.faiss
+backend/storage/vectors/*.json

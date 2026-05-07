@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+pandas
+openpyxl
+pdfplumber
+PyPDF2
+python-multipart
+faiss-cpu
+sentence-transformers
+numpy
